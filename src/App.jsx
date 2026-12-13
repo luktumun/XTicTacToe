@@ -22,7 +22,8 @@ function findWinningPattern(board) {
 function ScoreCard({ label, score, className }) {
   return (
     <div className={`score-card ${className}`}>
-      <span className="score-label">{label}</span>
+      <span className="score-label">{label}:</span>
+      {" "}
       <span className="score-value">{score}</span>
     </div>
   );
@@ -93,9 +94,9 @@ export default function App() {
         </header>
 
         <section className="scoreboard" aria-label="Scoreboard">
-          <ScoreCard label="Player X" score={scores.X} className="score-x" />
+          <ScoreCard label="X" score={scores.X} className="score-x" />
           <ScoreCard label="Draws" score={scores.draws} className="score-draws" />
-          <ScoreCard label="Player O" score={scores.O} className="score-o" />
+          <ScoreCard label="O" score={scores.O} className="score-o" />
         </section>
 
         <div
